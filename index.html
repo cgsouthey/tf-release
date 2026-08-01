@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Download Tigerfish</title>
+<meta name="description" content="Download and install Tigerfish — SQL schema / data compare, query editor and performance tools for SQL Server and Azure SQL." />
+<style>
+  :root{
+    --bg:#0f1115; --card:#171a21; --border:#262b36; --text:#e8ecf3; --muted:#9aa4b2;
+    --accent:#f0821e; --accent-2:#ffa94d; --ok:#3fb950;
+  }
+  @media (prefers-color-scheme: light){
+    :root{ --bg:#f6f7f9; --card:#ffffff; --border:#e3e6ea; --text:#1a1d23; --muted:#5b6470; --accent:#e0730c; --accent-2:#f0821e; }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text);
+    font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased; padding:0 20px;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:64px 0 80px}
+  .brand{display:flex; align-items:center; gap:14px; margin-bottom:8px}
+  .logo{width:44px;height:44px;border-radius:11px;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    display:flex;align-items:center;justify-content:center;font-size:24px}
+  h1{font-size:34px; letter-spacing:-.02em; margin:.2em 0 .1em}
+  .tag{color:var(--muted); font-size:17px; margin:0 0 34px}
+  .cta{
+    display:inline-flex; align-items:center; gap:12px; text-decoration:none;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2)); color:#1a1205;
+    font-weight:700; font-size:18px; padding:16px 28px; border-radius:12px;
+    box-shadow:0 8px 24px rgba(224,115,12,.28); transition:transform .08s ease, box-shadow .2s ease;
+  }
+  .cta:hover{transform:translateY(-1px); box-shadow:0 12px 30px rgba(224,115,12,.36)}
+  .cta small{font-weight:600; opacity:.75; font-size:13px}
+  .sub{color:var(--muted); font-size:13.5px; margin:14px 0 0}
+  .card{background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 26px; margin-top:34px}
+  .card h2{font-size:15px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 0 16px}
+  ol{margin:0; padding-left:22px}
+  ol li{margin:0 0 12px}
+  .warn{border-left:3px solid var(--accent); background:rgba(240,130,30,.08); padding:12px 16px; border-radius:8px; margin:6px 0 0}
+  .grid{display:flex; flex-wrap:wrap; gap:26px; margin-top:34px; color:var(--muted); font-size:14px}
+  .grid div{flex:1 1 200px}
+  .grid b{color:var(--text); display:block; font-weight:600; margin-bottom:3px}
+  code{background:rgba(127,127,127,.16); padding:2px 6px; border-radius:5px; font-size:13px}
+  footer{margin-top:48px; color:var(--muted); font-size:13px; border-top:1px solid var(--border); padding-top:20px}
+  a{color:var(--accent-2)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <div class="logo">🐟</div>
+    <div>
+      <div style="font-weight:700;font-size:15px;letter-spacing:.02em">TIGERFISH</div>
+      <div style="color:var(--muted);font-size:12.5px">Private test build</div>
+    </div>
+  </div>
+
+  <h1>Download Tigerfish</h1>
+  <p class="tag">SQL schema &amp; data compare, query editor, and performance tools for SQL Server and Azure SQL.</p>
+
+  <a class="cta" href="https://github.com/cgsouthey/tf-release/releases/latest/download/TigerfishApp-win-Setup.exe">
+    ⬇ Download for Windows <small>· latest · 64-bit</small>
+  </a>
+  <p class="sub">Installs just for you — no admin rights needed. Updates itself automatically after that.</p>
+
+  <div class="card">
+    <h2>Installing</h2>
+    <ol>
+      <li>Run the downloaded <code>TigerfishApp-win-Setup.exe</code>.</li>
+      <li>
+        Windows may show a blue <b>“Windows protected your PC”</b> box because this
+        test build isn’t code-signed yet.
+        <div class="warn">Click <b>More info</b> → <b>Run anyway</b> to continue. This is expected for the private test build.</div>
+      </li>
+      <li>Tigerfish installs and opens automatically.</li>
+      <li>Accept the terms on first launch — then you’re in.</li>
+    </ol>
+  </div>
+
+  <div class="grid">
+    <div><b>Requirements</b>Windows 10 or 11, 64-bit.</div>
+    <div><b>Updates</b>Automatic — new versions install quietly in the background.</div>
+    <div><b>Feedback</b>Use the in-app feedback button, or reply to your invite email.</div>
+  </div>
+
+  <footer>
+    Tigerfish is in private testing. Please don’t share this link outside the test group.<br>
+    © Tigerfish. All rights reserved.
+  </footer>
+</div>
+</body>
+</html>
